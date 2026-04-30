@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小兔鲜儿 - 24215220210 谭影月</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="shortcut-nav" aria-label="顶部快捷导航">
+            <div class="container shortcut-inner">
+                <p>实验一｜24215220210 谭影月</p>
+                <ul class="shortcut-list">
+                    <li><a href="#">请先登录</a></li>
+                    <li><a href="#">免费注册</a></li>
+                    <li><a href="#">我的订单</a></li>
+                    <li><a href="#">会员中心</a></li>
+                    <li><a href="#">帮助中心</a></li>
+                    <li><a href="#">在线客服</a></li>
+                    <li class="nav-item-with-tooltip">
+                        <a href="#">手机版</a>
+                        <div class="tooltip-box" aria-label="移动端下载二维码">
+                            <img src="./images/app_qr.png" alt="扫码下载小兔鲜儿 APP">
+                            <p>扫码下载 APP</p>
+                            <a href="#" class="download-button">直接下载</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="header-main">
+            <div class="container header-main-inner">
+                <h1 class="logo">
+                    <a href="#" aria-label="小兔鲜儿首页">
+                        <img src="./images/LOGO.PNG" alt="小兔鲜儿 Logo">
+                    </a>
+                </h1>
+
+                <nav class="main-nav" aria-label="商品分类导航">
+                    <ul class="main-nav-list">
+                        <li><a href="#">首页</a></li>
+                        <li><a href="#fresh">生鲜</a></li>
+                        <li><a href="#">美食</a></li>
+                        <li><a href="#">餐厨</a></li>
+                        <li><a href="#">电器</a></li>
+                        <li><a href="#">家居</a></li>
+                        <li><a href="#">洗护</a></li>
+                        <li><a href="#">服装</a></li>
+                    </ul>
+                </nav>
+
+                <form class="search-form" action="#" method="get">
+                    <label class="visually-hidden" for="search-keyword">搜索商品</label>
+                    <input id="search-keyword" name="keyword" type="search" placeholder="搜一搜商品">
+                    <button type="submit">搜索</button>
+                </form>
+
+                <a href="#" class="cart-link" aria-label="查看购物车">
+                    <span class="cart-icon">🛒</span>
+                    <span>购物车</span>
+                    <em>22</em>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section id="hero" class="hero-section" aria-labelledby="hero-title">
+            <h2 id="hero-title" class="visually-hidden">首页主视觉区域</h2>
+            <div class="container hero-layout" data-carousel data-interval="4000">
+                <div class="banner-viewport">
+                    <ul class="banner-track">
+                        <li class="banner-slide is-active">
+                            <img src="./images/banner1.png" alt="小兔鲜儿首页活动 Banner 1">
+                        </li>
+                        <li class="banner-slide">
+                            <img src="./images/banner_1.png" alt="小兔鲜儿首页活动 Banner 2">
+                        </li>
+                    </ul>
+                </div>
+
+                <aside class="category-panel" aria-label="商品分类列表">
+                    <ul class="category-list">
+                        <li><a href="#fresh"><strong>生鲜</strong><span>水果 蔬菜 肉禽蛋</span></a></li>
+                        <li><a href="#goods"><strong>美食</strong><span>面点 零食 茶饮</span></a></li>
+                        <li><a href="#"><strong>餐厨</strong><span>厨电 水具 餐具</span></a></li>
+                        <li><a href="#"><strong>电器</strong><span>电视 空调 洗衣机</span></a></li>
+                        <li><a href="#"><strong>家居</strong><span>床品 家饰 收纳</span></a></li>
+                        <li><a href="#"><strong>洗护</strong><span>清洁 护理 打酱油</span></a></li>
+                        <li><a href="#"><strong>东软</strong><span>姓名 学号 班级</span></a></li>
+                        <li><a href="#"><strong>服装</strong><span>上衣 裤子 羽绒服</span></a></li>
+                    </ul>
+                </aside>
+
+                <button class="banner-arrow banner-arrow-left" type="button" aria-label="上一张" data-carousel-prev>‹</button>
+                <button class="banner-arrow banner-arrow-right" type="button" aria-label="下一张" data-carousel-next>›</button>
+                <ol class="banner-dots">
+                    <li class="active" data-carousel-dot="0"></li>
+                    <li data-carousel-dot="1"></li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="goods" class="content-section new-goods-section" aria-labelledby="new-goods-title">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title-group">
+                        <h2 id="new-goods-title">新鲜好物</h2>
+                        <p>新鲜出炉 品质靠谱</p>
+                    </div>
+                    <a href="#" class="more-link">查看全部 &gt;</a>
+                </div>
+
+                <ul class="product-row">
+                    <li class="product-card">
+                        <a href="#"><img src="./images/goods1.png" alt="莫兰迪色 KN95 口罩"></a>
+                        <h3>莫兰迪色 KN95 级防护口罩</h3>
+                        <p>舒适亲肤，日常防护</p>
+                        <strong>￥79</strong>
+                    </li>
+                    <li class="product-card">
+                        <a href="#"><img src="./images/goods2.png" alt="紫檀外独板三层普洱茶盒"></a>
+                        <h3>紫檀外独板三层普洱茶盒</h3>
+                        <p>茶室收纳，古朴典雅</p>
+                        <strong>￥566</strong>
+                    </li>
+                    <li class="product-card">
+                        <a href="#"><img src="./images/goods3.png" alt="高颜值记事本"></a>
+                        <h3>法拉蒙高颜值记事本</h3>
+                        <p>学习办公，书写顺滑</p>
+                        <strong>￥58</strong>
+                    </li>
+                    <li class="product-card">
+                        <a href="#"><img src="./images/goods4.png" alt="科技布布艺沙发"></a>
+                        <h3>科技布布艺沙发</h3>
+                        <p>柔软耐磨，客厅优选</p>
+                        <strong>￥3579</strong>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="fresh" class="content-section floor-section" aria-labelledby="fresh-title">
+            <div class="container">
+                <div class="section-header floor-header">
+                    <h2 id="fresh-title">生鲜</h2>
+                    <ul class="floor-tabs">
+                        <li><a href="#">水果</a></li>
+                        <li><a href="#">蔬菜</a></li>
+                        <li><a href="#">肉禽蛋</a></li>
+                        <li><a href="#">海鲜</a></li>
+                        <li><a href="#">零食</a></li>
+                    </ul>
+                    <a href="#" class="more-link">查看全部 &gt;</a>
+                </div>
+                <div class="floor-layout">
+                    <a href="#" class="floor-cover"><img src="./images/fresh_left.png" alt="生鲜专区推广图"></a>
+                    <ul class="floor-products">
+                        <li><a href="#"><img src="./images/fresh1.png" alt="手抓饼烤肉组合"><h3>手抓饼烤肉组合</h3><p>加热即食</p><strong>￥89.99</strong></a></li>
+                        <li><a href="#"><img src="./images/fresh2.png" alt="云南红糖馒头"><h3>云南红糖馒头</h3><p>香甜松软</p><strong>￥9.99</strong></a></li>
+                        <li><a href="#"><img src="./images/fresh3.png" alt="日式海盐小圆饼"><h3>日式海盐小圆饼</h3><p>糖果零食</p><strong>￥58.00</strong></a></li>
+                        <li><a href="#"><img src="./images/fresh4.png" alt="全麦奶油小面包"><h3>全麦奶油小面包</h3><p>美味西点</p><strong>￥69.00</strong></a></li>
+                        <li><a href="#"><img src="./images/fresh5.png" alt="五福摩提大福"><h3>五福摩提大福</h3><p>软糯点心</p><strong>￥39.99</strong></a></li>
+                        <li><a href="#"><img src="./images/fresh6.png" alt="蜂蜜柚子茶"><h3>蜂蜜柚子茶</h3><p>冲调饮品</p><strong>￥89.99</strong></a></li>
+                        <li><a href="#"><img src="./images/fresh7.png" alt="巧克力礼盒"><h3>巧克力礼盒</h3><p>浓情礼盒</p><strong>￥120.00</strong></a></li>
+                        <li><a href="#"><img src="./images/fresh8.png" alt="抹茶奶油蛋糕"><h3>抹茶奶油蛋糕</h3><p>清新茶香</p><strong>￥60.00</strong></a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="topics" class="content-section topic-section" aria-labelledby="topic-title">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title-group">
+                        <h2 id="topic-title">最新专题</h2>
+                        <p>从商品到生活方式的内容延伸</p>
+                    </div>
+                    <a href="#" class="more-link">查看全部 &gt;</a>
+                </div>
+                <ul class="topic-list">
+                    <li><a href="#"><img src="./images/topic1.png" alt="春季餐桌专题"><h3>春季餐桌焕新指南</h3><p>1220 人浏览 · 1800 人收藏 · 246 条评论</p></a></li>
+                    <li><a href="#"><img src="./images/topic2.png" alt="居家收纳专题"><h3>居家收纳改造计划</h3><p>980 人浏览 · 1200 人收藏 · 168 条评论</p></a></li>
+                    <li><a href="#"><img src="./images/topic3.png" alt="通勤穿搭专题"><h3>一周通勤穿搭清单</h3><p>1560 人浏览 · 2300 人收藏 · 312 条评论</p></a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="site-footer">
+        <div class="footer-service">
+            <div class="container service-list">
+                <div>价格亲民</div>
+                <div>物流快捷</div>
+                <div>品质新鲜</div>
+                <div>售后无忧</div>
+            </div>
+        </div>
+
+        <div class="container footer-main">
+            <dl><dt>购物指南</dt><dd><a href="#">购物流程</a></dd><dd><a href="#">支付方式</a></dd><dd><a href="#">售后规则</a></dd></dl>
+            <dl><dt>配送方式</dt><dd><a href="#">配送运费</a></dd><dd><a href="#">配送范围</a></dd><dd><a href="#">配送时间</a></dd></dl>
+            <dl><dt>关于我们</dt><dd><a href="#">平台规则</a></dd><dd><a href="#">联系我们</a></dd><dd><a href="#">问题反馈</a></dd></dl>
+            <dl><dt>售后服务</dt><dd><a href="#">售后政策</a></dd><dd><a href="#">退款说明</a></dd><dd><a href="#">取消订单</a></dd></dl>
+            <div class="footer-contact">
+                <h3>服务热线</h3>
+                <p>客服电话 400-0000-110</p>
+                <p>工作时间 周一至周日 24小时全天无休，AI为您提供车轱辘服务</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>关于我们　|　帮助中心　|　售后服务　|　商务合作　|　搜索推荐</p>
+            <p>实验一 小兔鲜儿官网的模仿与改进｜学号：24215220210｜姓名：谭影月</p>
+        </div>
+    </footer>
+
+    <script src="./index.js"></script>
+</body>
+</html>
